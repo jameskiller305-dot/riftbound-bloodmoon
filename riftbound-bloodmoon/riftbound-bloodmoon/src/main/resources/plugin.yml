@@ -1,0 +1,5 @@
+name: RiftboundBloodmoon
+version: 1.0.0
+main: com.riftbound.addon.BloodmoonAddon
+api-version: '1.21'
+depend: [RiftboundSMP]
